@@ -1,5 +1,48 @@
-# Firebase Studio
+# 🚀 VHACK2026 – VexLens
 
-This is a NextJS starter in Firebase Studio.
+## 📌 Project Overview
+VexLens is a multilingual AI-powered application developed for VHACK2026. It is designed to make public services more inclusive and accessible by helping citizens understand and manage documents easily through AI-driven tools and an intuitive interface.
 
-To get started, take a look at src/app/page.tsx.
+---
+
+## ❗ Problem Statement
+Many citizens face difficulties in accessing and understanding public service information due to language barriers, complex documents, and lack of accessibility features. Existing solutions often do not cater to diverse user needs, especially for non-native speakers and individuals requiring assistive technologies.
+
+---
+
+## 💡 Solution
+VexLens provides an inclusive platform that simplifies public service interactions by offering:
+
+- AI-powered document understanding  
+- Multilingual support for better accessibility  
+- Voice-enabled interaction for ease of use  
+- Smart reminders for important tasks  
+
+---
+
+## ✨ Key Features
+- 📄 Document Scan / Upload  
+- 🤖 AI Document Summary  
+- 💬 AI Chat Assistant  
+- 🎤 Speech-to-Text  
+- 🔊 Text-to-Speech  
+- ⏰ Reminder System  
+- ♿ Accessibility-friendly Interface  
+
+---
+
+## 🛠️ Tech Stack
+- Frontend: Next.js (Firebase Studio)  
+- Backend: Firebase  
+- Database: Firestore  
+- Authentication: Firebase Auth  
+- AI Integration: Gemini 2.5 flash，Sea.lion
+- Design: Figma  
+
+---
+
+## 🧪 Getting Started
+
+1. Install dependencies:
+```bash
+npm install
