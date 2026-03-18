@@ -44,5 +44,10 @@ VexLens provides an inclusive platform that simplifies public service interactio
 ## 🧪 Getting Started
 
 1. Install dependencies:
-```bash
 npm install
+
+2. 2. Run the development server:
+npm run dev
+
+3.Open in browser
+http://localhost:3000
