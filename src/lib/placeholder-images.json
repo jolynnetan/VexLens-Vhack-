@@ -1,0 +1,35 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-illustration",
+      "description": "VoxLens Logo - Blue and Purple stylized VL glasses",
+      "imageUrl": "/Your paragraph text.png",
+      "imageHint": "glasses logo",
+      "priority": true
+    },
+    {
+      "id": "verification-scan",
+      "description": "IC Verification Scan Placeholder",
+      "imageUrl": "https://picsum.photos/seed/scan1/400/300",
+      "imageHint": "identity verification"
+    },
+    {
+      "id": "sample-mykad",
+      "description": "Sample Malaysian MyKad (Identity Card)",
+      "imageUrl": "https://picsum.photos/seed/malaysia-mykad-demo/600/400",
+      "imageHint": "id card"
+    },
+    {
+      "id": "sample-passport",
+      "description": "Sample Malaysian Passport",
+      "imageUrl": "https://picsum.photos/seed/malaysia-passport-demo/600/400",
+      "imageHint": "passport document"
+    },
+    {
+      "id": "demo-paragraph-text",
+      "description": "Your Paragraph Text Document",
+      "imageUrl": "https://picsum.photos/seed/paragraph-text/800/1200",
+      "imageHint": "text document"
+    }
+  ]
+}

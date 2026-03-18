@@ -1,0 +1,73 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 218 55% 94%;
+    --foreground: 217 72% 20%;
+    --card: 0 0% 100%;
+    --card-foreground: 217 72% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 217 72% 20%;
+    --primary: 217 72% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 193 81% 95%;
+    --secondary-foreground: 217 72% 20%;
+    --muted: 218 55% 90%;
+    --muted-foreground: 217 20% 45%;
+    --accent: 193 81% 73%;
+    --accent-foreground: 217 72% 20%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 217 20% 85%;
+    --input: 217 20% 85%;
+    --ring: 217 72% 48%;
+    --radius: 1rem;
+  }
+  .dark {
+    --background: 217 72% 10%;
+    --foreground: 218 55% 94%;
+    --card: 217 72% 12%;
+    --card-foreground: 218 55% 94%;
+    --popover: 217 72% 12%;
+    --popover-foreground: 218 55% 94%;
+    --primary: 217 72% 60%;
+    --primary-foreground: 217 72% 10%;
+    --secondary: 217 72% 20%;
+    --secondary-foreground: 218 55% 94%;
+    --muted: 217 72% 20%;
+    --muted-foreground: 217 20% 65%;
+    --accent: 193 81% 50%;
+    --accent-foreground: 217 72% 95%;
+    --border: 217 72% 20%;
+    --input: 217 72% 20%;
+    --ring: 217 72% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #B3B1F0 0%, #A1D1FF 100%);
+}
+
+.visually-impaired {
+  --background: 0 0% 0%;
+  --foreground: 60 100% 50%;
+  --primary: 60 100% 50%;
+  --primary-foreground: 0 0% 0%;
+  --card: 0 0% 10%;
+  --card-foreground: 60 100% 50%;
+  --accent: 60 100% 50%;
+  --border: 60 100% 50%;
+  font-size: 1.25rem;
+}
