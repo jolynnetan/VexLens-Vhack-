@@ -1,7 +1,7 @@
-# 🚀 VHACK2026 – VexLens
+# 🚀 VHACK2026 – VoxLens
 
 ## 📌 Project Overview
-VexLens is a multilingual AI-powered application developed for VHACK2026. It is designed to make public services more inclusive and accessible by helping citizens understand and manage documents easily through AI-driven tools and an intuitive interface.
+VoxLens is a multilingual AI-powered application developed for VHACK2026. It is designed to make public services more inclusive and accessible by helping citizens understand and manage documents easily through AI-driven tools and an intuitive interface.
 
 ---
 
@@ -11,7 +11,7 @@ Many citizens face difficulties in accessing and understanding public service in
 ---
 
 ## 💡 Solution
-VexLens provides an inclusive platform that simplifies public service interactions by offering:
+VoxLens provides an inclusive platform that simplifies public service interactions by offering:
 
 - AI-powered document understanding  
 - Multilingual support for better accessibility  
